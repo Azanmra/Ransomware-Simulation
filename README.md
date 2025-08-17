@@ -74,16 +74,15 @@ This is a brief simulation of how ransomware can affect a personal computer in r
 - If a ransomware attack occurs, immediately isolate the affected system from the network and attempt to restore files from a recent backup.
 - If restoring from backup is not possible, the safest approach is to reimage the affected system and reconfigure the network to ensure it is secure and fully operational.
 
-<a href='https://postimg.cc/S2QmrphX' target='_blank'><img src='https://i.postimg.cc/S2QmrphX/Capture15.png' border='0' alt='Capture15'/></a>
+<a href="https://ibb.co/3YyCn56R"><img src="https://i.ibb.co/84D7HnvY/Capture15.png" alt="Capture15" border="0"></a>
 
-<a href='https://postimg.cc/JyxLtdkR' target='_blank'><img src='https://i.postimg.cc/JyxLtdkR/Capture13.png' border='0' alt='Capture13'/></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/twZFrdC3/Capture13.png" alt="Capture13" border="0"></a>
 
-<a href='https://postimg.cc/XXm0Z5pB' target='_blank'><img src='https://i.postimg.cc/XXm0Z5pB/Capture14.png' border='0' alt='Capture14'/></a>
-
+<a href="https://ibb.co/DD7v08Qg"><img src="https://i.ibb.co/C5nYRMQs/Capture14.png" alt="Capture14" border="0"></a>
 
 Before running any suspicious files, a good practice is to scan them using VirusTotal.com. Malware is constantly evolving, and sometimes system security software may not detect it. VirusTotal checks the file against multiple antivirus engines to determine if it is potentially safe to use.
 
-<a href='https://postimg.cc/ZW9HW9vn' target='_blank'><img src='https://i.postimg.cc/ZW9HW9vn/Capture16.png' border='0' alt='Capture16'/></a>
+<a href="https://ibb.co/ns3FFbQc"><img src="https://i.ibb.co/bgHkkPNB/Capture16.png" alt="Capture16" border="0"></a>
 
-<a href='https://postimg.cc/B8HCCdgG' target='_blank'><img src='https://i.postimg.cc/B8HCCdgG/Capture17.png' border='0' alt='Capture17'/></a>
+<a href="https://ibb.co/TBnBGWPS"><img src="https://i.ibb.co/JRbRT3r4/Capture17.png" alt="Capture17" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'></a><br />
 
